@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Message</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <img src="slfbc logo.jpg" alt="Church logo" class="logo">
+        <h1>SLFBC Message Library</h1>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="upload-section">
+      <h2>Upload a Message</h2>
+      <p>Add the sermon details, then choose its audio or video file.</p>
+
+      <form id="uploadForm">
+        <label for="title">Message title</label>
+        <input id="title" type="text" required>
+
+        <label for="pastor">Pastor's name</label>
+        <input id="pastor" type="text" required>
+
+        <label for="messageDate">Date preached</label>
+        <input id="messageDate" type="date" required>
+
+        <label for="tags">Tags</label>
+        <input
+          id="tags"
+          type="text"
+          placeholder="Example: Faith, Trust, Sunday Service"
+          required
+        >
+
+        <label for="description">Description (optional)</label>
+        <textarea id="description" rows="5"></textarea>
+
+        <label for="mediaFile">Audio or video file</label>
+        <input
+          id="mediaFile"
+          type="file"
+          accept="audio/*,video/*"
+          required
+        >
+
+        <button type="submit" class="upload-button">Upload Message</button>
+      </form>
+
+      <p id="uploadMessage"></p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="upload.js"></script>
+</body>
+</html>

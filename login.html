@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Team Sign In</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <img src="slfbc logo.jpg" alt="Church logo" class="logo">
+        <h1>Church Message Library</h1>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="login-section">
+      <h2>Media Team Sign In</h2>
+      <p>Sign in to upload a church message.</p>
+
+      <form id="loginForm">
+        <label for="email">Email address</label>
+        <input
+          id="email"
+          type="email"
+          placeholder="Enter your email"
+          required
+        >
+
+        <label for="password">Password</label>
+        <input
+          id="password"
+          type="password"
+          placeholder="Enter your password"
+          required
+        >
+
+        <button type="submit" class="upload-button">Sign In</button>
+      </form>
+
+      <p id="loginMessage"></p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

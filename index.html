@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLFBC Message Library</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <img class="top-bar">
+     <img src="slfbc logo.jpg" alt="church logo" class="logo"> <h1>SLFBC Message Library</h1>
+      <a href="login.html" class="upload-button">Upload Message</a>
+    </div>
+
+    <p>Find, listen to, and revisit messages that build your faith.</p>
+  </header>
+
+  <main>
+    <h2>Past Messages</h2>
+
+    <input
+      class="search-bar"
+      id="searchInput"
+      type="text"
+      placeholder="Search by tag, pastor, or date"
+    >
+<section class="message-list" id="messageList"></section>
+    
+  </main>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
